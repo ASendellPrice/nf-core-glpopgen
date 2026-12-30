@@ -31,6 +31,26 @@
 
 ![nf-core/glpopgen metro map](docs/images/glpopgen_metro_map.png)
 
+<details>
+<summary>Development: issues for each section of the map</summary>
+
+| Section | Issues | Release |
+| --- | --- | --- |
+| [1. Inputs](https://github.com/ASendellPrice/nf-core-glpopgen/issues?q=label%3A%22map+1+Inputs%22) | #2, #3, #4 | R1 |
+| [2. Calibration](https://github.com/ASendellPrice/nf-core-glpopgen/issues?q=label%3A%22map+2+Calibration%22) | #25 | R1 |
+| [3. Genotype likelihoods](https://github.com/ASendellPrice/nf-core-glpopgen/issues?q=label%3A%22map+3+Genotype+likelihoods%22) | #10 | R1 |
+| [4. Structure & relatedness](https://github.com/ASendellPrice/nf-core-glpopgen/issues?q=label%3A%22map+4+Structure+%26+relatedness%22) | #11, #12, #13, #26, #14 | R1 |
+| [5. Inbreeding](https://github.com/ASendellPrice/nf-core-glpopgen/issues?q=label%3A%22map+5+Inbreeding%22) | #23, #24 | Later |
+| [6. Site allele frequencies](https://github.com/ASendellPrice/nf-core-glpopgen/issues?q=label%3A%22map+6+Site+allele+frequencies%22) | #15, #22 | Later |
+| [7. Per-population analyses](https://github.com/ASendellPrice/nf-core-glpopgen/issues?q=label%3A%22map+7+Per-population+analyses%22) | #16, #17, #18, #19, #20 | Later |
+| [8. Quality control](https://github.com/ASendellPrice/nf-core-glpopgen/issues?q=label%3A%22map+8+Quality+control%22) | #6, #7, #8, #9 | Later |
+| [9. Reporting](https://github.com/ASendellPrice/nf-core-glpopgen/issues?q=label%3A%22map+9+Reporting%22) | #21 | R1 |
+
+Each issue also carries a `map N ...` label. Progress is tracked on the [project board](https://github.com/users/ASendellPrice/projects/3).
+
+</details>
+
+
 <!-- TODO nf-core: Fill in short bullet-pointed list of the default steps in the pipeline -->2. Present QC for raw reads ([`MultiQC`](http://multiqc.info/))
 
 ## Usage
